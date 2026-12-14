@@ -6,8 +6,6 @@ Catalog, grade-distribution and CES values come from public UT Austin pages or r
 
 This is **not an official degree audit, institutional research report, or evaluation of instruction**. Use UT's IDA for a student's official progress, confirm requirements with an academic advisor, and use the linked UT sources as authoritative.
 
-> **Repository rename:** this project is being rebranded from `IEXDevs/ut-catalog-data` to **UT Data**. Only the repository owner can perform the GitHub rename. After the repository is renamed to `IEXDevs/ut-data`, GitHub's rename redirect keeps existing `IEXDevs/ut-catalog-data` links working.
-
 ## Datasets
 
 | Dataset | Files | Coverage | Current contents |
