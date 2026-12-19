@@ -710,10 +710,6 @@ Found an error? Open an issue with the record's source URL or report and what th
 ## License and attribution
 
 * **UT content** (catalog course titles, descriptions, requirement text and policies; grading-distribution report content; and Course Evaluation Survey report content) belongs to The University of Texas at Austin, which keeps all rights to it. This project's license does not grant any rights to UT's content.
-* **The dataset compilation** (the JSON structure, parsed rules, normalized codes, cross-references, quality reports, data selection and arrangement) is © IEXDevs and licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, share and adapt it, including commercially, if you credit IEXDevs.
+* **The dataset compilation** (the JSON structure, parsed rules, normalized codes, cross-references, quality reports, data selection and arrangement) is Copyright (c) 2026 Sid Chevvan. All Rights Reserved. No copying, modification, redistribution, or commercial use is permitted without prior express written permission; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
-When you use or publish anything built from this data, include this credit:
-
-> UT Data compiled by IEXDevs (https://github.com/IEXDevs/ut-data), licensed under CC BY 4.0. Catalog, grade-distribution, and course-evaluation content © The University of Texas at Austin.
-
-If you change the data, say so, as CC BY 4.0 requires. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). This project is not affiliated with or endorsed by The University of Texas at Austin.
+This project is not affiliated with or endorsed by The University of Texas at Austin.
